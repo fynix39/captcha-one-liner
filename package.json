@@ -1,0 +1,1 @@
+{"description":"Funniest CAPTCHA One-Liner — make.fun bounty entry: a program that writes one line a CAPTCHA says to a human proving they are not a robot.","license":"MIT","main":"main.ts","name":"captcha-one-liner","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
